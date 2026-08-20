@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="厦门海沧钟山水美宫送王船仪式阶段与王船形制互动可视化">
+  <title>送王船｜仪式阶段与王船形制</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@400;500&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --swc-ivory-100:#f3eee3;
+      --swc-ivory-200:#e8dfcf;
+      --swc-ink-900:#211f1b;
+      --swc-ink-600:#5e5a52;
+      --swc-cinnabar-600:#7a4f47;
+      --swc-pine-600:#687263;
+      --swc-ochre-500:#a38a63;
+      --swc-bg-canvas:var(--swc-ivory-100);
+      --swc-bg-panel:var(--swc-ivory-200);
+      --swc-text-primary:var(--swc-ink-900);
+      --swc-text-secondary:var(--swc-ink-600);
+      --swc-accent-cinnabar:var(--swc-cinnabar-600);
+      --swc-accent-pine:var(--swc-pine-600);
+      --swc-accent-ochre:var(--swc-ochre-500);
+      --swc-space-xs:8px;
+      --swc-space-sm:16px;
+      --swc-space-md:24px;
+      --swc-space-lg:40px;
+      --swc-space-xl:64px;
+      --swc-space-2xl:96px;
+      --swc-space-3xl:160px;
+      --swc-radius-soft:12px;
+      --display:'Ma Shan Zheng','STKaiti','KaiTi',serif;
+      --serif:'Noto Serif SC','Songti SC','STSong',serif;
+      --sans:'Noto Sans SC','Microsoft YaHei','PingFang SC',sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{background:var(--swc-bg-canvas);color:var(--swc-text-primary);scroll-behavior:smooth}
+    body{margin:0;font-family:var(--sans);background:var(--swc-bg-canvas);overflow-x:hidden}
+    a{color:inherit}
+    img{display:block;max-width:100%}
+    button{font:inherit}
+    .eyebrow{font-size:13px;letter-spacing:.36em;color:var(--swc-accent-cinnabar)}
+    .hero{height:280vh;background:var(--swc-bg-canvas)}
+    .hero-sticky{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center;background:var(--swc-ink-900)}
+    .hero-card{position:absolute;inset:0;overflow:hidden;transform-origin:center center;will-change:transform,border-radius}
+    .hero-media{position:absolute;inset:0;background:#100f0d}
+    .hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 52%;filter:saturate(.78) contrast(1.05) brightness(.88);transform:scale(1.035)}
+    .hero-media::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 48%,transparent 20%,rgba(8,7,6,.26) 70%,rgba(8,7,6,.72) 110%)}
+    .hero-mask{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none;will-change:opacity}
+    #maskText{font-family:var(--display);font-size:300px;letter-spacing:30px;transform-box:fill-box;transform-origin:center;will-change:transform}
+    .hero-copy{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;z-index:3;color:var(--swc-ivory-100);text-align:center;pointer-events:none;opacity:0}
+    .hero-meta{display:grid;justify-items:center;transform:translateY(180px)}
+    .hero-copy p{margin:0;font-family:var(--serif);font-size:clamp(18px,1.8vw,32px);letter-spacing:.3em}
+    .hero-copy small{margin-top:22px;font-size:12px;letter-spacing:.4em;color:rgba(243,238,227,.65)}
+    .scroll-cue{position:absolute;left:50%;bottom:42px;z-index:4;transform:translateX(-50%);font-size:12px;letter-spacing:.3em;color:rgba(243,238,227,.76);display:flex;align-items:center;gap:14px}
+    .scroll-cue::before{content:"";width:48px;height:1px;background:currentColor}
+    .intro{min-height:100vh;padding:16vh 8vw 14vh;display:grid;grid-template-columns:1.05fr .95fr;gap:9vw;align-items:center;position:relative}
+    .intro-copy{max-width:680px}
+    .intro h2,.section-heading h2,.structure-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(48px,5vw,92px);line-height:1.14;margin:18px 0 30px}
+    .intro p,.section-heading p,.structure-head p{color:var(--swc-text-secondary);font-size:18px;line-height:2;letter-spacing:.08em}
+    .intro-visual{position:relative;height:min(68vh,720px);display:grid;place-items:center}
+    .intro-photo{width:min(680px,100%);height:100%;object-fit:cover;filter:saturate(.62) contrast(.95);border-radius:var(--swc-radius-soft);box-shadow:0 24px 55px rgba(33,31,27,.12);-webkit-mask-image:radial-gradient(ellipse 76% 80% at center,#000 64%,transparent 100%);mask-image:radial-gradient(ellipse 76% 80% at center,#000 64%,transparent 100%)}
+    .intro-seal{position:absolute;right:-20px;bottom:5%;width:124px;height:124px;border:1px solid var(--swc-accent-cinnabar);border-radius:50%;display:grid;place-items:center;color:var(--swc-accent-cinnabar);font-family:var(--serif);font-size:18px;letter-spacing:.15em;background:rgba(243,238,227,.82)}
+    .timeline{position:relative;padding:12vh 5vw 18vh;background:var(--swc-bg-canvas)}
+    .section-heading{width:min(1050px,86vw);margin:0 auto 11vh;text-align:center}
+    .section-heading .eyebrow{display:block}
+    .timeline-list{position:relative;width:min(1660px,94vw);margin:auto;padding:8vh 0}
+    .timeline-line{position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(transparent,var(--swc-accent-ochre) 5%,var(--swc-accent-ochre) 95%,transparent);transform-origin:top;will-change:transform}
+    .ritual-step{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 170px minmax(0,1fr);align-items:center;min-height:35vh;padding:2.4vh 0}
+    .stage-marker{grid-column:2;justify-self:center;position:relative;z-index:3;width:42px;height:42px;border:1px solid var(--swc-accent-ochre);border-radius:50%;background:var(--swc-bg-canvas);display:grid;place-items:center;font-family:var(--serif);font-size:13px;color:var(--swc-accent-cinnabar);transition:transform .45s ease,background .45s ease,color .45s ease}
+    .stage-visual{position:relative;width:min(620px,39vw);height:30vh;min-height:250px;max-height:360px;will-change:transform,opacity}
+    .stage-visual img{width:100%;height:100%;object-fit:cover;filter:saturate(.7) contrast(.94);border-radius:var(--swc-radius-soft);box-shadow:0 18px 42px rgba(33,31,27,.12);-webkit-mask-image:radial-gradient(ellipse 77% 82% at center,#000 70%,transparent 100%);mask-image:radial-gradient(ellipse 77% 82% at center,#000 70%,transparent 100%);transition:transform .75s cubic-bezier(.2,.7,.2,1),filter .6s ease;will-change:transform}
+    .stage-visual.secondary{position:absolute;width:52%;height:56%;right:-8%;bottom:-10%;opacity:.42;z-index:-1}
+    .stage-content{max-width:560px;will-change:transform,opacity}
+    .stage-no{font-family:var(--serif);font-size:14px;letter-spacing:.3em;color:var(--swc-accent-cinnabar)}
+    .stage-title{margin:12px 0 16px;font-family:var(--serif);font-size:clamp(30px,3vw,58px);font-weight:500;line-height:1.2;transform-origin:left center;transition:transform .5s cubic-bezier(.2,.8,.2,1),color .4s ease;will-change:transform}
+    .stage-content p{margin:0;color:var(--swc-text-secondary);font-size:16px;line-height:1.9;letter-spacing:.06em}
+    .ritual-step:nth-child(odd) .stage-visual{grid-column:1;justify-self:end}
+    .ritual-step:nth-child(odd) .stage-content{grid-column:3;justify-self:start;text-align:left}
+    .ritual-step:nth-child(even) .stage-content{grid-column:1;grid-row:1;justify-self:end;text-align:right}
+    .ritual-step:nth-child(even) .stage-visual{grid-column:3;grid-row:1;justify-self:start}
+    .ritual-step:nth-child(even) .stage-title{transform-origin:right center}
+    .ritual-step .stage-marker{grid-row:1}
+    .ritual-step:hover .stage-title,.ritual-step:focus-within .stage-title{transform:scale(1.11);color:var(--swc-accent-cinnabar)}
+    .ritual-step:hover .stage-visual>img,.ritual-step:focus-within .stage-visual>img{transform:scale(1.035);filter:saturate(.9) contrast(1)}
+    .ritual-step:hover .stage-marker{transform:scale(1.18);background:var(--swc-accent-cinnabar);color:var(--swc-ivory-100)}
+    .structure{min-height:120vh;padding:14vh 6vw 12vh;background:var(--swc-bg-panel);position:relative;overflow:hidden}
+    .structure-head{width:min(1040px,88vw);margin:0 auto 9vh;text-align:center}
+    .structure-canvas{position:relative;width:min(1540px,94vw);height:auto;aspect-ratio:16/10;margin:auto;display:grid;place-items:center;border-top:1px solid rgba(122,79,71,.2);border-bottom:1px solid rgba(122,79,71,.2)}
+    .boat-media{position:absolute;inset:0;display:block;overflow:hidden}
+    .boat-ai{position:absolute;inset:0;display:block;width:100%;height:100%;min-width:0;min-height:0;max-width:none;max-height:none;object-fit:contain;object-position:center;filter:drop-shadow(0 24px 34px rgba(33,31,27,.10));will-change:transform,opacity}
+    .hotspot{position:absolute;left:var(--x);top:var(--y);width:86px;height:86px;display:grid;place-items:center;transform:translate(-50%,-50%);border:0;background:transparent;cursor:pointer;outline:none;z-index:3}
+    .hotspot .dot{width:18px;height:18px;border:4px solid var(--swc-accent-cinnabar);border-radius:50%;background:var(--swc-bg-canvas);box-shadow:0 5px 18px rgba(33,31,27,.18);transition:transform .35s ease,background .35s ease}
+    .hotspot:hover .dot,.hotspot:focus .dot{transform:scale(1.55);background:var(--swc-accent-cinnabar)}
+    .structure-card{position:absolute;left:50%;top:50%;z-index:5;width:300px;padding:22px 24px;border:1px solid rgba(122,79,71,.28);border-radius:12px;background:rgba(243,238,227,.94);box-shadow:0 18px 52px rgba(33,31,27,.15);pointer-events:none;opacity:0;visibility:hidden;transform:translate(-50%,-50%);backdrop-filter:blur(8px)}
+    .structure-card small{color:var(--swc-accent-cinnabar);letter-spacing:.25em}
+    .structure-card h3{font-family:var(--serif);font-size:28px;font-weight:500;margin:8px 0 10px}
+    .structure-card p{margin:0;color:var(--swc-text-secondary);font-size:14px;line-height:1.75}
+    .structure-legend{position:absolute;left:28px;bottom:28px;font-size:12px;letter-spacing:.18em;color:var(--swc-text-secondary)}
+    footer{padding:70px 8vw 90px;display:grid;grid-template-columns:1fr auto;gap:40px;border-top:1px solid rgba(122,79,71,.18);font-size:12px;line-height:2;color:var(--swc-text-secondary)}
+    footer a{text-decoration-thickness:1px;text-underline-offset:4px}
+    @media (max-width:900px){
+      .intro{grid-template-columns:1fr;padding-left:7vw;padding-right:7vw}.intro-visual{height:58vh}.ritual-step{grid-template-columns:1fr 70px;min-height:68vh}.timeline-line{left:auto;right:34px}.stage-marker{grid-column:2!important;grid-row:1!important}.stage-visual,.ritual-step:nth-child(even) .stage-visual{grid-column:1!important;grid-row:1!important;width:82vw;justify-self:start!important;align-self:start}.stage-content,.ritual-step:nth-child(even) .stage-content{grid-column:1!important;grid-row:1!important;align-self:end;justify-self:start!important;text-align:left!important;padding:0 4vw 5vh;background:linear-gradient(transparent,rgba(243,238,227,.96) 45%)}.stage-title{transform-origin:left center!important}.structure-canvas{height:auto;aspect-ratio:3/4}.boat-ai{width:100%;height:100%}footer{grid-template-columns:1fr}}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stage-title,.stage-visual img,.hotspot .dot{transition:none!important}}
+  </style>
+  <link rel="icon" href="data:,">
+  <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+</head>
+<body>
+  <section class="hero" id="hero" aria-label="王船化吉开场">
+    <div class="hero-sticky">
+      <div class="hero-card">
+        <div class="hero-media"><img src="assets/hero-b08.jpg" alt="钟山水美宫送王船化吉，王船在火焰中焚化"></div>
+        <svg class="hero-mask" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <mask id="title-cutout">
+              <rect width="1920" height="1080" fill="white"></rect>
+              <text id="maskText" x="960" y="625" text-anchor="middle" fill="black">送王船</text>
+            </mask>
+          </defs>
+          <rect width="1920" height="1080" fill="#211f1b" mask="url(#title-cutout)"></rect>
+        </svg>
+      </div>
+      <div class="hero-copy">
+        <div class="hero-meta">
+          <p>王船化吉 · 送厄迎祥</p>
+          <small>厦门 · 海沧 · 钟山水美宫</small>
+        </div>
+      </div>
+      <div class="scroll-cue">向下进入仪式</div>
+    </div>
+  </section>
+
+  <main>
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="intro-copy reveal">
+        <span class="eyebrow">世界非物质文化遗产</span>
+        <h2 id="intro-title">从一场火，<br>回看一艘船的诞生。</h2>
+        <p>送王船是闽南沿海社区禳灾祈安的仪式实践。钟山水美宫的王船由真实木料建造，从立杆升旗、安栈造船，到巡境、做醮与化吉，时间与海洋记忆被装进同一艘船。</p>
+      </div>
+      <div class="intro-visual reveal">
+        <img class="intro-photo" src="assets/temple-b02.jpg" alt="厦门海沧钟山水美宫建筑正面">
+        <div class="intro-seal">水美宫</div>
+      </div>
+    </section>
+
+    <section class="timeline" id="ritual" aria-labelledby="timeline-title">
+      <header class="section-heading reveal">
+        <span class="eyebrow">仪式阶段</span>
+        <h2 id="timeline-title">由立杆，到化吉</h2>
+        <p>沿中央时间线向下浏览。鼠标经过阶段名称，文字与对应照片会同步放大。</p>
+      </header>
+      <div class="timeline-list">
+        <div class="timeline-line" aria-hidden="true"></div>
+
+        <article class="ritual-step" tabindex="0">
+          <figure class="stage-visual"><img src="assets/stage-01-b03.jpg" alt="水美宫前立起高灯与旗杆"></figure>
+          <div class="stage-marker">一</div>
+          <div class="stage-content"><span class="stage-no">第一阶段</span><h3 class="stage-title">立杆升旗</h3><p>水美宫前装高灯、立旗杆。高灯如海岸的灯塔，宣告仪式周期开始，也为往来船只寄寓平安。</p></div>
+        </article>
+
+        <article class="ritual-step" tabindex="0">
+          <div class="stage-content"><span class="stage-no">第二阶段</span><h3 class="stage-title">安栈造船</h3><p>择木、安龙骨、合船板。王船按真实福船的结构制作，木作过程持续数十日。</p></div>
+          <div class="stage-marker">二</div>
+          <figure class="stage-visual"><img src="assets/stage-02-b04.jpg" alt="匠人在水美宫内制作木质王船"></figure>
+        </article>
+
+        <article class="ritual-step" tabindex="0">
+          <figure class="stage-visual"><img src="assets/stage-03-b05.jpg" alt="匠人为王船船首安装龙眼"></figure>
+          <div class="stage-marker">三</div>
+          <div class="stage-content"><span class="stage-no">第三阶段</span><h3 class="stage-title">安龙眼</h3><p>船首装眼，意味着王船获得辨识方向与巡察四方的能力；红绸垂落，完成点睛。</p></div>
+        </article>
+
+        <article class="ritual-step" tabindex="0">
+          <div class="stage-content"><span class="stage-no">第四阶段</span><h3 class="stage-title">进水 · 竖桅 · 请帆</h3><p>船体下水检验，再竖起桅杆、请上船帆。王船从木作器物转化为可以启程的仪式载体。</p></div>
+          <div class="stage-marker">四</div>
+          <figure class="stage-visual"><img src="assets/stage-04-b06.jpg" alt="王船船体在水边进行进水仪式"></figure>
+        </article>
+
+        <article class="ritual-step" tabindex="0">
+          <figure class="stage-visual"><img src="assets/stage-05-b11.jpg" alt="装饰完成、竖起桅帆的钟山水美宫王船"></figure>
+          <div class="stage-marker">五</div>
+          <div class="stage-content"><span class="stage-no">第五阶段</span><h3 class="stage-title">出栈 · 添载</h3><p>完成彩绘、桅帆与仪仗后，王船移出船栈。柴、米、油、盐及生活用品被依次装载上船。</p></div>
+        </article>
+
+        <article class="ritual-step" tabindex="0">
+          <div class="stage-content"><span class="stage-no">第六阶段</span><h3 class="stage-title">巡境 · 落锚 · 做醮</h3><p>众人抬船绕境，沿途祭拜。王船最终安位，设坛做醮，为社区祈安并慰藉海上亡灵。</p></div>
+          <div class="stage-marker">六</div>
+          <figure class="stage-visual"><img src="assets/stage-06-b01.jpg" alt="人群抬着王船在钟山社区巡境"><img class="stage-visual secondary" src="assets/stage-06-alt-b07.jpg" alt="王船巡境队伍的另一视角"></figure>
+        </article>
+
+        <article class="ritual-step" tabindex="0">
+          <figure class="stage-visual"><img src="assets/hero-b08.jpg" alt="夜间王船化吉，火焰包围完整船体"></figure>
+          <div class="stage-marker">七</div>
+          <div class="stage-content"><span class="stage-no">第七阶段</span><h3 class="stage-title">王船化吉</h3><p>王船在辞送仪式后点火焚化。火焰将灾厄与祈愿一并送走，仪式在“化吉”中完成。</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="structure" id="structure" aria-labelledby="structure-title">
+      <header class="structure-head reveal">
+        <span class="eyebrow">王船形制</span>
+        <h2 id="structure-title">一艘可以巡境的福船</h2>
+        <p>侧视结构为 AI 生成的形制示意，并非文物测绘复原。移动鼠标或键盘聚焦热点，查看船首、中舱、桅帆、船尾与船底的说明。</p>
+      </header>
+      <div class="structure-canvas">
+        <div class="boat-media" role="group" aria-label="AI生成的王船侧视结构图">
+          <img class="boat-ai" src="assets/boat-ai-wangchuan.png" alt="AI生成的钟山水美宫王船侧视结构示意，包含狮首船头、三桅船帆、王爷厅、船尾纹饰和船底龙骨">
+          <button class="hotspot" style="--x:10%;--y:64%" type="button" data-title="狮首与龙眼" data-index="01" data-desc="船首绘狮首并安装龙眼，承担镇煞、辨向与开路的象征意义。" aria-label="查看狮首与龙眼结构"><span class="dot"></span></button>
+          <button class="hotspot" style="--x:50%;--y:62%" type="button" data-title="王爷厅与水仙门" data-index="02" data-desc="船舱中部设置王爷厅与门面，屋顶采用闽南建筑装饰语汇，是仪式空间的核心。" aria-label="查看王爷厅与水仙门结构"><span class="dot"></span></button>
+          <button class="hotspot" style="--x:50%;--y:29%" type="button" data-title="桅杆、船帆与号旗" data-index="03" data-desc="多桅与船帆构成王船最醒目的轮廓，号旗书写代天巡狩等仪式信息。" aria-label="查看桅杆船帆与号旗结构"><span class="dot"></span></button>
+          <button class="hotspot" style="--x:91%;--y:65%" type="button" data-title="船尾龙纹" data-index="04" data-desc="船尾以龙纹和彩绘收束船体，兼具护航、威仪与识别作用。" aria-label="查看船尾龙纹结构"><span class="dot"></span></button>
+          <button class="hotspot" style="--x:54%;--y:84%" type="button" data-title="龙骨与船底" data-index="05" data-desc="龙骨贯穿船体，是安栈造船的结构起点，也让王船具备真实船只的体量与承载关系。" aria-label="查看龙骨与船底结构"><span class="dot"></span></button>
+        </div>
+        <aside class="structure-card" aria-live="polite"><small>结构 01</small><h3>狮首与龙眼</h3><p>移动鼠标至结构热点查看说明。</p></aside>
+        <div class="structure-legend">悬停 / 聚焦结构圆点</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>课堂作业 · 图片用于非商业课程展示，保留原始资料来源。结构图为基于公开形制资料生成的 AI 示意图，非文物测绘复原。</div>
+    <div><a href="https://m.thepaper.cn/baijiahao_10452474" target="_blank" rel="noreferrer">图片资料：今日海沧</a>　<a href="https://www.ihchina.cn/project_details/15155/" target="_blank" rel="noreferrer">项目资料：中国非遗网</a></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.defaults({duration:.8,ease:'power2.out'});
+
+    const mm=gsap.matchMedia();
+    mm.add({motion:'(prefers-reduced-motion: no-preference)',reduce:'(prefers-reduced-motion: reduce)'},context=>{
+      const {motion}=context.conditions;
+      if(!motion){
+        gsap.set(['.hero-copy','.reveal','.structure-card'],{autoAlpha:1});
+        gsap.set('.hero-mask',{autoAlpha:0});
+        return;
+      }
+
+      gsap.set('#maskText',{scale:7,transformOrigin:'50% 50%'});
+      gsap.set('.hero-copy',{autoAlpha:0,y:36});
+      gsap.set('.hero-mask',{autoAlpha:0});
+
+      const heroTl=gsap.timeline({
+        defaults:{ease:'power3.inOut'},
+        scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom bottom',scrub:1,id:'hero-mask'}
+      });
+      heroTl
+        .to('.hero-mask',{autoAlpha:1,duration:.18},.08)
+        .to('#maskText',{scale:1,duration:.58},.06)
+        .to('.hero-copy',{autoAlpha:1,y:0,duration:.34},.58)
+        .to('.scroll-cue',{autoAlpha:0,y:12,duration:.18},.56)
+        .to('.hero-card',{scale:.88,y:-28,borderRadius:28,duration:.34},.72)
+        .to('.hero-mask',{autoAlpha:0,duration:.22},.82)
+        .to('.hero-copy',{autoAlpha:0,y:-24,duration:.2},.9);
+
+      gsap.utils.toArray('.reveal').forEach((el,index)=>{
+        gsap.fromTo(el,{autoAlpha:0,y:64},{autoAlpha:1,y:0,scrollTrigger:{trigger:el,start:'top 84%',end:'top 55%',scrub:.6,refreshPriority:index+1}});
+      });
+
+      gsap.fromTo('.timeline-line',{scaleY:0},{scaleY:1,ease:'none',scrollTrigger:{trigger:'.timeline-list',start:'top 72%',end:'bottom 40%',scrub:true,id:'timeline-line'}});
+
+      gsap.utils.toArray('.ritual-step').forEach((step,index)=>{
+        const visual=step.querySelector('.stage-visual');
+        const content=step.querySelector('.stage-content');
+        gsap.fromTo(visual,{autoAlpha:.18,y:70,scale:.94},{autoAlpha:1,y:-18,scale:1,scrollTrigger:{trigger:step,start:'top 88%',end:'bottom 28%',scrub:.75,refreshPriority:index+10}});
+        gsap.fromTo(content,{autoAlpha:.28,y:42},{autoAlpha:1,y:-8,scrollTrigger:{trigger:step,start:'top 82%',end:'center 48%',scrub:.55,refreshPriority:index+10}});
+        ScrollTrigger.create({trigger:step,start:'center 62%',end:'center 38%',toggleClass:{targets:step,className:'is-active'},refreshPriority:index+10});
+      });
+    });
+
+    document.querySelectorAll('.hotspot').forEach(hotspot=>{
+      const card=document.querySelector('.structure-card');
+      const small=card.querySelector('small');
+      const title=card.querySelector('h3');
+      const desc=card.querySelector('p');
+      const show=()=>{
+        small.textContent=`结构 ${hotspot.dataset.index}`;
+        title.textContent=hotspot.dataset.title;
+        desc.textContent=hotspot.dataset.desc;
+        gsap.to(card,{autoAlpha:1,scale:1,duration:.35,overwrite:true});
+      };
+      const hide=()=>gsap.to(card,{autoAlpha:0,scale:.96,duration:.25,overwrite:true});
+      hotspot.addEventListener('mouseenter',show);
+      hotspot.addEventListener('mouseleave',hide);
+      hotspot.addEventListener('focus',show);
+      hotspot.addEventListener('blur',hide);
+    });
+
+    const canvas=document.querySelector('.structure-canvas');
+    const card=document.querySelector('.structure-card');
+    const xTo=gsap.quickTo(card,'x',{duration:.35,ease:'power3.out'});
+    const yTo=gsap.quickTo(card,'y',{duration:.35,ease:'power3.out'});
+    canvas.addEventListener('mousemove',event=>{
+      const rect=canvas.getBoundingClientRect();
+      xTo(event.clientX-rect.left-rect.width/2+26);
+      yTo(event.clientY-rect.top-rect.height/2-36);
+    });
+
+    window.addEventListener('load',()=>ScrollTrigger.refresh());
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
